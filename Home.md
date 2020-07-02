@@ -1,7 +1,5 @@
 # Dungeonpack Resources Wiki
 
-### Welcome, and enjoy!
-
 Roadmap:
 
 * Create custom weapons for each class [2/4]
