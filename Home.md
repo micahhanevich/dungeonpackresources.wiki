@@ -2,5 +2,5 @@
 
 Roadmap:
 
-* Create custom weapons for each class [2/4]
-* Create 3 skins for each custom weapon [3/12]
+* Create custom weapons for each class [**XX**OO]
+* Create 3 skins for each custom weapon [**XXX**OOOOOOOOO]
